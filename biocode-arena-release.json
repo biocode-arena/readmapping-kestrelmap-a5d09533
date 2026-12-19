@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "a5d095333cf923dbf34de0336d05e876135211f21fdbe4d2e242efa4b40f1be3",
+  "bench": "readmapping",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.6.1",
+    "context": "none",
+    "development_id": "20261218T203349442709_readmapping_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "1adbd1e1d444e9f2dbb9a16e54f4ffe4e33319e86a11d7f45aab87ba4979fb77",
+    "mode": "agent",
+    "model": "gemini-helium-xhigh",
+    "prompt_sha256": "ee8c53f2d279969ff52cb764c2d5f674fce93aa9534346847af0c543fda23f3c",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "KestrelMap"
+}
